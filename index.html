@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHARIOW BUSINESS — Créez votre revenu avec des produits digitaux | N.B.S Boutique</title>
+<meta name="description" content="Le guide pas à pas pour lancer votre boutique de produits digitaux sur Chariow, trouver vos premiers clients et encaisser vos premières ventes — même en partant de zéro.">
+<meta property="og:title" content="CHARIOW BUSINESS — Le guide pour lancer votre revenu digital">
+<meta property="og:description" content="Méthode pas à pas : créer votre boutique, publier votre premier produit et encaisser vos premières ventes.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0e14; --card:#141924; --card2:#1a2030; --text:#eef1f7; --muted:#9aa3b5;
+    --gold:#f5b942; --gold2:#e09f1f; --green:#22c55e; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+  h1{font-size:clamp(1.7rem,5.5vw,2.6rem);font-weight:800;line-height:1.2;letter-spacing:-.02em}
+  h2{font-size:clamp(1.3rem,4.5vw,1.8rem);font-weight:800;line-height:1.25;margin-bottom:18px}
+  h3{font-size:1.05rem;font-weight:700}
+  p{color:var(--muted)}
+  .lead{font-size:1.05rem;color:var(--text)}
+  .gold{color:var(--gold)}
+
+  .topbar{padding:16px 0;border-bottom:1px solid #232a3a;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .brand span{color:var(--gold)}
+  .topbar a{color:var(--muted);text-decoration:none;font-size:.9rem}
+
+  .hero{padding:64px 0 48px;text-align:center;position:relative}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% 0%,rgba(245,185,66,.12),transparent 70%);pointer-events:none}
+  .badge{display:inline-block;background:rgba(245,185,66,.12);color:var(--gold);border:1px solid rgba(245,185,66,.35);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:20px}
+  .hero p.lead{max-width:560px;margin:18px auto 0}
+
+  .btn{display:inline-block;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#141414;font-weight:800;font-size:1.05rem;padding:18px 36px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(245,185,66,.25);transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(245,185,66,.35)}
+  .btn-block{display:block;text-align:center;max-width:420px;margin:0 auto}
+  .cta-note{font-size:.85rem;color:var(--muted);margin-top:12px}
+
+  .price-card{background:var(--card);border:1px solid #232a3a;border-radius:var(--radius);padding:28px;max-width:460px;margin:36px auto 0;text-align:center}
+  .old-price{color:var(--muted);text-decoration:line-through;font-size:1.1rem}
+  .new-price{font-size:2.4rem;font-weight:800;color:var(--gold);margin:4px 0 14px}
+  .price-card .btn{width:100%}
+  .guarantee{font-size:.85rem;color:var(--muted);margin-top:14px;display:flex;align-items:center;justify-content:center;gap:8px}
+
+  .pain{background:var(--card)}
+  .pain-list{list-style:none;display:grid;gap:14px;margin-top:8px}
+  .pain-list li{background:var(--card2);border-left:3px solid #ef4444;border-radius:10px;padding:14px 16px;font-size:.95rem}
+  .pain-list li b{color:var(--text)}
+
+  .grid{display:grid;gap:16px;margin-top:8px}
+  @media(min-width:640px){.grid-2{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid #232a3a;border-radius:var(--radius);padding:22px}
+  .card .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:rgba(245,185,66,.14);color:var(--gold);font-weight:800;margin-bottom:12px}
+  .card p{font-size:.92rem;margin-top:6px}
+
+  .chapters{list-style:none;counter-reset:ch;display:grid;gap:12px}
+  .chapters li{background:var(--card);border:1px solid #232a3a;border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+  .chapters li:before{counter-increment:ch;content:counter(ch);flex:0 0 auto;width:28px;height:28px;border-radius:8px;background:var(--gold);color:#141414;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+  .chapters b{display:block;color:var(--text)}
+  .chapters span{font-size:.9rem}
+
+  .bonus{border:1px dashed rgba(245,185,66,.5);background:rgba(245,185,66,.05)}
+  .bonus-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #232a3a;font-size:.95rem}
+  .bonus-row:last-of-type{border-bottom:0}
+  .bonus-row .val{color:var(--gold);font-weight:700;white-space:nowrap}
+  .bonus-total{display:flex;justify-content:space-between;font-weight:800;padding-top:12px;border-top:2px solid #232a3a}
+  .bonus-total .val{color:var(--gold)}
+
+  .quote{background:var(--card);border:1px solid #232a3a;border-radius:var(--radius);padding:22px;font-size:.95rem}
+  .quote .who{margin-top:12px;font-size:.85rem;color:var(--gold);font-weight:700}
+  .quote .stars{color:var(--gold);letter-spacing:2px;margin-bottom:8px}
+
+  .faq details{background:var(--card);border:1px solid #232a3a;border-radius:12px;padding:16px 18px;margin-bottom:12px}
+  .faq summary{font-weight:700;cursor:pointer;color:var(--text)}
+  .faq details p{margin-top:10px;font-size:.93rem}
+
+  .final{background:radial-gradient(600px 300px at 50% 100%,rgba(245,185,66,.1),transparent 70%)}
+  .final .btn{margin-top:24px}
+  .urgency{display:inline-block;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.4);color:#f87171;font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:8px}
+
+  footer{border-top:1px solid #232a3a;padding:28px 0 40px;text-align:center;font-size:.8rem;color:var(--muted)}
+  footer a{color:var(--muted)}
+  .wa{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.4);z-index:50}
+  .wa svg{width:28px;height:28px;fill:#fff}
+</style>
+</head>
+<body>
+
+<div class="wrap topbar">
+  <div class="brand">N.B.S <span>Boutique</span></div>
+  <a href="https://ophkivqe.mychariow.co">Tous les guides →</a>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">🔥 OFFRE -50 % — aujourd'hui seulement</span>
+    <h1>Créez votre revenu avec les <span class="gold">produits digitaux</span>, même en partant de zéro</h1>
+    <p class="lead">CHARIOW BUSINESS est le guide pas à pas qui vous accompagne de la création de votre boutique jusqu'à votre première vente encaissée. Sans technique compliquée, sans stock, sans gros budget de départ.</p>
+    <div class="price-card">
+      <div class="old-price">8,52 $US</div>
+      <div class="new-price">4,26 $US</div>
+      <a class="btn" href="https://ophkivqe.mychariow.co/prd_8nf3dwxi">Je lance mon activité maintenant →</a>
+      <div class="guarantee">🔒 Paiement sécurisé · Livraison immédiate après achat</div>
+    </div>
+  </div>
+</section>
+
+<section class="pain">
+  <div class="wrap">
+    <h2>Vous reconnaissez-vous dans l'une de ces situations ?</h2>
+    <ul class="pain-list">
+      <li>💸 <b>Vous voulez un revenu complémentaire</b> mais vous ne savez pas par où commencer ni quoi vendre.</li>
+      <li>🌀 <b>Vous avez déjà essayé</b> des vidéos YouTube et des conseils par-ci par-là, et vous êtes resté bloqué sans résultat concret.</li>
+      <li>🚫 <b>Vous croyez qu'il faut beaucoup d'argent</b> ou des compétences techniques pour vendre en ligne.</li>
+      <li>⏳ <b>Vous perdez du temps</b> à chercher des informations dispersées au lieu de suivre un chemin clair, étape par étape.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Pourquoi les produits digitaux changent tout</h2>
+    <div class="grid grid-2">
+      <div class="card"><span class="num">1</span><h3>Zéro stock, zéro logistique</h3><p>Vous créez une fois, vous vendez à l'infini. Aucun colis à expédier, aucune rupture de stock.</p></div>
+      <div class="card"><span class="num">2</span><h3>Démarrage à petit budget</h3><p>Une idée, un smartphone ou un ordinateur, et une plateforme de paiement. C'est tout ce qu'il faut pour lancer.</p></div>
+      <div class="card"><span class="num">3</span><h3>Paiement Mobile Money & carte</h3><p>Vos clients vous paient avec les moyens qu'ils utilisent déjà au quotidien, où qu'ils soient.</p></div>
+      <div class="card"><span class="num">4</span><h3>Revenu qui travaille 24 h/24</h3><p>Votre boutique vend pendant que vous dormez, étudiez ou travaillez. La livraison est automatique.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Ce que vous allez apprendre dans <span class="gold">CHARIOW BUSINESS</span></h2>
+    <ol class="chapters">
+      <li><div><b>Créer votre boutique en quelques minutes</b><span>Configuration complète de votre espace de vente, étape par étape, avec des captures d'écran.</span></div></li>
+      <li><div><b>Choisir un produit qui se vend</b><span>Comment identifier une idée rentable et la transformer en guide, formation ou fichier téléchargeable.</span></div></li>
+      <li><div><b>Rédiger une fiche produit qui convertit</b><span>Les mots exacts qui transforment un visiteur curieux en acheteur.</span></div></li>
+      <li><div><b>Fixer le bon prix</b><span>Ni trop cher, ni bradé : la méthode pour un prix qui maximise vos revenus.</span></div></li>
+      <li><div><b>Attirer vos premiers clients gratuitement</b><span>WhatsApp, TikTok, Facebook : les stratégies simples pour amener du trafic sans budget pub.</span></div></li>
+      <li><div><b>Encaisser et livrer automatiquement</b><span>Configuration des paiements et de la livraison automatique, de A à Z.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="pain">
+  <div class="wrap">
+    <h2>Et en bonus, vous recevez :</h2>
+    <div class="card bonus">
+      <div class="bonus-row"><span>🎁 Checklist de lancement jour par jour</span><span class="val">Inclus</span></div>
+      <div class="bonus-row"><span>🎁 Modèles de messages WhatsApp pour vendre sans harceler</span><span class="val">Inclus</span></div>
+      <div class="bonus-row"><span>🎁 Liste d'idées de produits digitaux faciles à créer</span><span class="val">Inclus</span></div>
+      <div class="bonus-row"><span>🎁 Accès aux mises à jour futures du guide</span><span class="val">Inclus</span></div>
+      <div class="bonus-total"><span>Valeur totale du pack</span><span class="val">Bien plus que 4,26 $</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Ils ont suivi le guide</h2>
+    <div class="grid grid-2">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>« Remplacez ce texte par un vrai témoignage client : ce qu'il a réussi grâce au guide, en une ou deux phrases concrètes. »</p>
+        <div class="who">— Prénom, Ville (à personnaliser)</div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>« Remplacez ce texte par un deuxième témoignage : un résultat précis et vérifiable vaut mieux qu'une promesse. »</p>
+        <div class="who">— Prénom, Ville (à personnaliser)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <details><summary>Je suis totalement débutant(e), est-ce fait pour moi ?</summary><p>Oui. Le guide part de zéro : chaque étape est illustrée, sans jargon technique. Si vous savez utiliser WhatsApp, vous pouvez suivre ce guide.</p></details>
+    <details><summary>Comment vais-je recevoir le guide ?</summary><p>Immédiatement après le paiement, vous recevez un lien de téléchargement sécurisé dans votre espace client. Aucune attente.</p></details>
+    <details><summary>Comment puis-je payer ?</summary><p>Mobile Money (Orange, MTN, Moov, Wave) et carte bancaire, selon votre pays.</p></details>
+    <details><summary>Et si le guide ne me convient pas ?</summary><p>Contactez-nous sur WhatsApp après votre achat : nous trouvons ensemble une solution.</p></details>
+    <details><summary>Ce guide garantit-il que je vais gagner de l'argent ?</summary><p>Aucun produit honnête ne peut le garantir : vos résultats dépendent de votre application. Ce guide vous donne la méthode et les étapes, le travail reste le vôtre.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap" style="text-align:center">
+    <span class="urgency">⏰ Prix de lancement -50 % : 4,26 $US au lieu de 8,52 $US</span>
+    <h2>Votre première vente en ligne est à <span class="gold">4,26 $</span> de distance</h2>
+    <p class="lead">C'est moins qu'un repas. Et c'est la seule dépense nécessaire pour savoir exactement comment lancer votre activité digitale, étape par étape.</p>
+    <a class="btn btn-block" href="https://ophkivqe.mychariow.co/prd_8nf3dwxi">Je télécharge CHARIOW BUSINESS maintenant</a>
+    <p class="cta-note">Accès immédiat · Paiement sécurisé · Lecture sur téléphone et ordinateur</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>N.B.S Boutique</b> — Guides pratiques pour vendre en ligne et développer son activité.</p>
+    <p style="margin-top:8px">
+      <a href="https://ophkivqe.mychariow.co">Boutique</a> ·
+      <a href="https://ophkivqe.mychariow.co/pages/mentions-legales">Mentions légales</a> ·
+      <a href="https://ophkivqe.mychariow.co/pages/conditions">Conditions</a> ·
+      <a href="https://ophkivqe.mychariow.co/pages/confidentialite">Confidentialité</a>
+    </p>
+    <p style="margin-top:12px">© 2026 N.B.S Boutique. Ce site n'est pas affilié à Facebook ou Meta. Les informations fournies sont à titre informatif et ne constituent pas un conseil financier.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/22655049285" target="_blank" rel="noopener" aria-label="Nous contacter sur WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.2-1.8-1.8-3.8-1.8-6C5.3 9.3 10.1 4.5 16 4.5s10.7 4.8 10.7 10.7-4.8 9.6-10.7 9.6zm5.9-7.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-1.9-.9-3.1-1.6-4.4-3.7-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6s-.8-1.9-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-1.2 1.2-1.5 2.4-1.4 3.6.2 2.6 2.2 5.2 2.5 5.5.3.4 3.9 5.9 9.4 8.3 3.5 1.5 4.9 1.6 6.7 1.4 1.1-.2 2.4-.9 2.7-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5z"/></svg>
+</a>
+
+</body>
+</html>
